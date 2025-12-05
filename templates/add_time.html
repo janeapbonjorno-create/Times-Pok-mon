@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<div class="form-add-time">
+  <h2>Criar novo time</h2>
+  <form method="POST" action="{{ url_for('add_time') }}">
+    <label for="nome_time">Nome do time:</label><br>
+    <input type="text" id="nome_time" name="nome_time" maxlength="40" required><br><br>
+    <button type="submit">Criar</button>
+    <a href="{{ url_for('boasVindas') }}">Cancelar</a>
+  </form>
+</div>
+{% endblock conteudo %}

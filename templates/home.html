@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<div class="dashboard">
+
+  <div class="titulo">
+    <h1>Bem vindo, {{ user }}! Aqui estão suas equipes:</h1>
+  </div>
+
+  <div class="grid-times">
+    {# Itera pelos times (cada time é um dict {'nome':..., 'slots':[...]}) #}
+    {% for t in times %}
+      <div class="slot">
+        <div class="time-card" onclick="location.href='{{ url_for('ver_time', nome_time=t['nome']) }}'">
+          <a href="{{ url_for('ver_time', nome_time=t['nome']) }}" class="time-link" onclick="event.stopPropagation();">
+            <span class="time-nome">{{ t['nome'] }}</span>
+          </a>
+
+          <form method="POST" action="{{ url_for('delete_time', nome_time=t['nome']) }}"
+                onsubmit="return confirm('Remover {{ t['nome'] }}?');"
+                onclick="event.stopPropagation();" class="del-form">
+            <button type="submit" class="btn-del" title="Remover time">✖</button>
+          </form>
+        </div>
+      </div>
+    {% endfor %}
+
+    {# Card para adicionar novo time (sempre visível) #}
+    <div class="slot">
+      <div class="time-card vazio" onclick="location.href='{{ url_for('add_time') }}'">
+        <a href="{{ url_for('add_time') }}" class="btn-add" onclick="event.stopPropagation();">
+          <span class="plus">＋</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock conteudo %}

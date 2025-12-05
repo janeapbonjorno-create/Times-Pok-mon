@@ -1,0 +1,446 @@
+{
+    "usuarios": [
+        {
+            "nome": "Blue",
+            "senha": "PARGEA",
+            "times": [
+                {
+                    "nome": "Gold, Silver",
+                    "slots": [
+                        {
+                            "nome": "pidgeot",
+                            "id": 18,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png",
+                            "tipos": [
+                                "normal",
+                                "flying"
+                            ]
+                        },
+                        {
+                            "nome": "alakazam",
+                            "id": 65,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png",
+                            "tipos": [
+                                "psychic"
+                            ]
+                        },
+                        {
+                            "nome": "rhydon",
+                            "id": 112,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/112.png",
+                            "tipos": [
+                                "ground",
+                                "rock"
+                            ]
+                        },
+                        {
+                            "nome": "gyarados",
+                            "id": 130,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png",
+                            "tipos": [
+                                "water",
+                                "flying"
+                            ]
+                        },
+                        {
+                            "nome": "exeggutor",
+                            "id": 103,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png",
+                            "tipos": [
+                                "grass",
+                                "psychic"
+                            ]
+                        },
+                        {
+                            "nome": "arcanine",
+                            "id": 59,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+                            "tipos": [
+                                "fire"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "nome": "Black2 e White2",
+                    "slots": [
+                        {
+                            "nome": "arcanine",
+                            "id": 59,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+                            "tipos": [
+                                "fire"
+                            ]
+                        },
+                        {
+                            "nome": "alakazam",
+                            "id": 65,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png",
+                            "tipos": [
+                                "psychic"
+                            ]
+                        },
+                        {
+                            "nome": "machamp",
+                            "id": 68,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png",
+                            "tipos": [
+                                "fighting"
+                            ]
+                        },
+                        {
+                            "nome": "exeggutor",
+                            "id": 103,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png",
+                            "tipos": [
+                                "grass",
+                                "psychic"
+                            ]
+                        },
+                        {
+                            "nome": "gyarados",
+                            "id": 130,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png",
+                            "tipos": [
+                                "water",
+                                "flying"
+                            ]
+                        },
+                        {
+                            "nome": "aerodactyl",
+                            "id": 142,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/142.png",
+                            "tipos": [
+                                "rock",
+                                "flying"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "registro": [
+                "2025-12-05T04:31:14.604829",
+                "2025-12-05T04:32:49.002133",
+                "2025-12-05T04:43:37.774146"
+            ]
+        },
+        {
+            "nome": "Steven",
+            "senha": "Stone",
+            "times": [
+                {
+                    "nome": "Ruby Sapphire",
+                    "slots": [
+                        {
+                            "nome": "skarmory",
+                            "id": 227,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/227.png",
+                            "tipos": [
+                                "steel",
+                                "flying"
+                            ]
+                        },
+                        {
+                            "nome": "cradily",
+                            "id": 346,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/346.png",
+                            "tipos": [
+                                "rock",
+                                "grass"
+                            ]
+                        },
+                        {
+                            "nome": "claydol",
+                            "id": 344,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/344.png",
+                            "tipos": [
+                                "ground",
+                                "psychic"
+                            ]
+                        },
+                        {
+                            "nome": "armaldo",
+                            "id": 348,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/348.png",
+                            "tipos": [
+                                "rock",
+                                "bug"
+                            ]
+                        },
+                        {
+                            "nome": "aggron",
+                            "id": 306,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/306.png",
+                            "tipos": [
+                                "steel",
+                                "rock"
+                            ]
+                        },
+                        {
+                            "nome": "metagross",
+                            "id": 376,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/376.png",
+                            "tipos": [
+                                "steel",
+                                "psychic"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "nome": "Black2 White2",
+                    "slots": [
+                        {
+                            "nome": "metagross",
+                            "id": 376,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/376.png",
+                            "tipos": [
+                                "steel",
+                                "psychic"
+                            ]
+                        },
+                        {
+                            "nome": "aggron",
+                            "id": 306,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/306.png",
+                            "tipos": [
+                                "steel",
+                                "rock"
+                            ]
+                        },
+                        {
+                            "nome": "excadrill",
+                            "id": 530,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/530.png",
+                            "tipos": [
+                                "ground",
+                                "steel"
+                            ]
+                        },
+                        {
+                            "nome": "archeops",
+                            "id": 567,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/567.png",
+                            "tipos": [
+                                "rock",
+                                "flying"
+                            ]
+                        },
+                        {
+                            "nome": "cradily",
+                            "id": 346,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/346.png",
+                            "tipos": [
+                                "rock",
+                                "grass"
+                            ]
+                        },
+                        {
+                            "nome": "armaldo",
+                            "id": 348,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/348.png",
+                            "tipos": [
+                                "rock",
+                                "bug"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "registro": [
+                "2025-12-05T04:36:00.566325"
+            ]
+        },
+        {
+            "nome": "Cynthia",
+            "senha": "Garchomp",
+            "times": [
+                {
+                    "nome": "Diamond & Pearl",
+                    "slots": [
+                        {
+                            "nome": "spiritomb",
+                            "id": 442,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/442.png",
+                            "tipos": [
+                                "ghost",
+                                "dark"
+                            ]
+                        },
+                        {
+                            "nome": "gastrodon",
+                            "id": 423,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/423.png",
+                            "tipos": [
+                                "water",
+                                "ground"
+                            ]
+                        },
+                        {
+                            "nome": "roserade",
+                            "id": 407,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/407.png",
+                            "tipos": [
+                                "grass",
+                                "poison"
+                            ]
+                        },
+                        {
+                            "nome": "lucario",
+                            "id": 448,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/448.png",
+                            "tipos": [
+                                "fighting",
+                                "steel"
+                            ]
+                        },
+                        {
+                            "nome": "milotic",
+                            "id": 350,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/350.png",
+                            "tipos": [
+                                "water"
+                            ]
+                        },
+                        {
+                            "nome": "garchomp",
+                            "id": 445,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png",
+                            "tipos": [
+                                "dragon",
+                                "ground"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "nome": "Black2 & White2",
+                    "slots": [
+                        {
+                            "nome": "spiritomb",
+                            "id": 442,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/442.png",
+                            "tipos": [
+                                "ghost",
+                                "dark"
+                            ]
+                        },
+                        {
+                            "nome": "milotic",
+                            "id": 350,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/350.png",
+                            "tipos": [
+                                "water"
+                            ]
+                        },
+                        {
+                            "nome": "togekiss",
+                            "id": 468,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/468.png",
+                            "tipos": [
+                                "fairy",
+                                "flying"
+                            ]
+                        },
+                        {
+                            "nome": "lucario",
+                            "id": 448,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/448.png",
+                            "tipos": [
+                                "fighting",
+                                "steel"
+                            ]
+                        },
+                        {
+                            "nome": "glaceon",
+                            "id": 471,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/471.png",
+                            "tipos": [
+                                "ice"
+                            ]
+                        },
+                        {
+                            "nome": "garchomp",
+                            "id": 445,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png",
+                            "tipos": [
+                                "dragon",
+                                "ground"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "registro": [
+                "2025-12-05T04:38:55.269975"
+            ]
+        },
+        {
+            "nome": "Leon",
+            "senha": "Monarca",
+            "times": [
+                {
+                    "nome": "Sword & Shield",
+                    "slots": [
+                        {
+                            "nome": "aegislash-shield",
+                            "id": 681,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/681.png",
+                            "tipos": [
+                                "steel",
+                                "ghost"
+                            ]
+                        },
+                        {
+                            "nome": "dragapult",
+                            "id": 887,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/887.png",
+                            "tipos": [
+                                "dragon",
+                                "ghost"
+                            ]
+                        },
+                        {
+                            "nome": "haxorus",
+                            "id": 612,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/612.png",
+                            "tipos": [
+                                "dragon"
+                            ]
+                        },
+                        {
+                            "nome": "seismitoad",
+                            "id": 537,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/537.png",
+                            "tipos": [
+                                "water",
+                                "ground"
+                            ]
+                        },
+                        {
+                            "nome": "cinderace",
+                            "id": 815,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/815.png",
+                            "tipos": [
+                                "fire"
+                            ]
+                        },
+                        {
+                            "nome": "charizard",
+                            "id": 6,
+                            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+                            "tipos": [
+                                "fire",
+                                "flying"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "registro": [
+                "2025-12-05T04:40:44.279918",
+                "2025-12-05T04:44:15.787777"
+            ]
+        }
+    ]
+}

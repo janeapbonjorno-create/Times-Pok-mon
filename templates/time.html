@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+
+<div class="dashboard">
+
+    <div class="titulo">
+        <h1>{{ time["nome"] }}</h1>
+        <p>Clique em um slot para adicionar ou visualizar um Pokémon.</p>
+    </div>
+
+    <a href="{{ url_for('voltar_times') }}" class="btn-voltar">⟵ Voltar</a>
+
+    <div class="grid-slots">
+
+        {% for i in range(6) %}
+            {% set poke = time["slots"][i] %}
+            
+            <div class="slot">
+
+                {% if poke %}
+                    <div class="poke-card"
+                         onclick="location.href='{{ url_for('pokedex', nome_time=time['nome'], slot=i, busca=poke.nome) }}'">
+
+                        <img src="{{ poke.sprite }}" class="poke-sprite">
+
+                        <p class="poke-name">{{ poke.nome|capitalize }}</p>
+
+                        <a href="{{ url_for('remover_pokemon', nome_time=time['nome'], slot=i) }}"
+                           class="btn-del"
+                           onclick="event.stopPropagation(); return confirm('Remover {{ poke.nome }} do time?')">
+                            ✖
+                        </a>
+                    </div>
+
+                {% else %}
+                    <div class="poke-card vazio"
+                         onclick="location.href='{{ url_for('pokedex', nome_time=time['nome'], slot=i) }}'">
+                        <span class="plus">＋</span>
+                    </div>
+                {% endif %}
+
+            </div>
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock conteudo %}

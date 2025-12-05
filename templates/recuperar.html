@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<div class="page-center">
+    <form method="POST" action="{{url_for('recuperarSenha')}}">
+        <h2>Recuperar Senha</h2>
+
+        <label>Nome: </label>
+        <input type="text" name="nome">
+
+        <button type="submit">OK</button>
+    </form>
+</div>
+{% endblock conteudo %}
